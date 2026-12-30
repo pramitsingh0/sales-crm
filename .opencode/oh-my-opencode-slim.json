@@ -1,0 +1,29 @@
+{
+  "$schema": "https://unpkg.com/oh-my-opencode-slim@latest/oh-my-opencode-slim.schema.json",
+  "preset": "sales-crm-trial",
+  "presets": {
+    "sales-crm-trial": {
+      "extends": "hybrid",
+      "orchestrator": {
+        "model": "openai/gpt-6.3-astra",
+        "variant": "medium"
+      },
+      "oracle": {
+        "model": "openai/gpt-6.2-sol",
+        "variant": "high"
+      },
+      "designer": {
+        "model": "openai/gpt-6.2-sol",
+        "variant": "high"
+      },
+      "explorer": {
+        "model": "alibaba-token-plan/deepseek-v4.1-flash-1214",
+        "variant": "high"
+      },
+      "fixer": {
+        "model": "alibaba-token-plan/deepseek-v4.1-flash-1214",
+        "variant": "high"
+      }
+    }
+  }
+}
